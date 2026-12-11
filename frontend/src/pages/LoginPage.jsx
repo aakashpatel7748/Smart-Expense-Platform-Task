@@ -25,10 +25,7 @@ export default function LoginPage() {
     }
   };
 
-  const fillDemo = () => {
-    setEmail('aakash@example.com');
-    setPassword('Password@123');
-  };
+
 
   return (
     <div className="min-h-screen bg-slate-50 flex items-center justify-center p-4">
@@ -87,15 +84,6 @@ export default function LoginPage() {
           </button>
         </form>
 
-        <div className="mt-4 pt-4 border-t border-slate-100">
-          <button
-            type="button"
-            onClick={fillDemo}
-            className="w-full py-2 px-3 bg-slate-100 hover:bg-slate-200 text-slate-700 font-medium text-xs rounded-lg transition-colors"
-          >
-            Use Seeded Demo Account (aakash@example.com)
-          </button>
-        </div>
 
         <p className="mt-5 text-center text-xs text-slate-600">
           Don&apos;t have an account?{' '}
