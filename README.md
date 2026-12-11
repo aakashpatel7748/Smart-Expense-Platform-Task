@@ -102,3 +102,20 @@ docker compose up --build
 - `GET /api/settlements` | `POST /api/settlements` | `PUT /api/settlements/:id` | `DELETE /api/settlements/:id`
 - `GET /api/analytics/overview`
 - `GET /api/health`
+
+## Screenshots
+
+### Dashboard Overview & Analytics
+![Dashboard Overview](screenshots/01_dashboard_overview.png)
+
+### Groups Management
+![Groups List](screenshots/02_groups_list.png)
+
+### Group Balances & Simplified Pending Settlements
+![Group Balances](screenshots/03_group_balances.png)
+
+### Expense Splitting (Equal, Exact & Percentage)
+![Add Expense Split Modal](screenshots/04_add_expense_modal.png)
+
+### Expenses Ledger (Search, Filter & Pagination)
+![Expenses Ledger](screenshots/05_expenses_ledger.png)
